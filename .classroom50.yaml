@@ -1,0 +1,13 @@
+schema: "classroom50/repo-config/v1"
+classroom: "nit-programming-language-2026"
+assignment: "k0402"
+secret: "nmm2dsr0"
+owner:
+  username: "ragurint"
+  id: 334759826
+  accepted_at: "2026-12-20T15:13:35Z"
+source:
+  owner: "nit-robotics-ProgrammingLanguage-2026"
+  owner_id: 326343566
+  repo: "template-task0402-double_calc"
+  branch: "main"
